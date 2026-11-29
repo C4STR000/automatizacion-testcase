@@ -8,8 +8,8 @@ export default defineConfig({
   use: {
     baseURL: 'https://umsspira-sooty.vercel.app/',
     trace: 'on-first-retry',
-    headless: false,
-    launchOptions: { slowMo: 700 },
+    headless: Boolean(process.env.CI),
+    launchOptions: { slowMo: process.env.CI ? 0 : 700 },
   },
   projects: [
     { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
