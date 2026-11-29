@@ -35,7 +35,7 @@ Ejecuta los siguientes comandos desde la raíz del proyecto:
 
 | Objetivo | Comando |
 |---|---|
-| Ejecutar solo el test `TC-EP08-HU4-15` | `npx playwright test tests/tc-ep08-hu15.spec.ts` |
+| Ejecutar el test `TC-EP08-HU4-15` (en Chrome y Firefox) | `npx playwright test tests/tc-ep08-hu15.spec.ts` |
 | Ver el navegador mientras corre (modo visual) Por defecto | `npx playwright test tests/tc-ep08-hu15.spec.ts --headed` |
 | Ejecutar paso a paso con interfaz interactiva | `npx playwright test tests/tc-ep08-hu15.spec.ts --ui` |
 | Ejecutar solo en Chrome (`chromium`) | `npx playwright test tests/tc-ep08-hu15.spec.ts --project=chromium` |
@@ -76,4 +76,4 @@ En `playwright.config.ts` no hay un `reporter` configurado, por lo que Playwrigh
 
 - [ ] `npm install` finalizó sin errores y creó `node_modules`.
 - [ ] `npx playwright install` descargó los navegadores requeridos.
-- [ ] `npx playwright test tests/tc-ep08-hu15.spec.ts --project=chromium` ejecuta la prueba correctamente.
+- [ ] `npx playwright test tests/tc-ep08-hu15.spec.ts` ejecuta la prueba correctamente en Chrome (`chromium`) y Firefox (`firefox`).
